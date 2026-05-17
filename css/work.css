@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f0f0f;
+  color: #f5f5f5;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #635050;
+  border-bottom: 2px solid #2c2c2b;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #393936;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #3f3e3e;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+  color: #343232;
+}
+
+/* WORK PAGE */
+.work-container {
+  padding: 40px;
+  text-align: center;
+}
+
+/* LOGO */
+.project-logo img {
+  width: 180px;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  border: 2px solid #c49a6c;
+}
+
+/* TITLE */
+.title {
+  color: #c49a6c;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+/* DESCRIPTION BOX */
+.project-box {
+  max-width: 800px;
+  margin: auto;
+  background: #1a1a1a;
+  padding: 20px;
+  border-left: 4px solid #c49a6c;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.project-box p {
+  line-height: 1.6;
+  color: #ddd;
+  margin-bottom: 15px;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  background: #1a0f0a;
+  border-top: 2px solid #3b2a22;
+  color: #aaa;
+}
+.project-logo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.project-logo img {
+  width: 160px;
+  height: auto;
+  border-radius: 10px;
+  border: 2px solid #c49a6c;
+}
+.logo img {
+  width: 60px;
+  height: auto;
+}
